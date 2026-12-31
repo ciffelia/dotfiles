@@ -2,11 +2,8 @@
 
 format = "${custom.wsl}$all"
 
-{{- if $isWsl }}
-
 [git_status]
-windows_starship = "starship.exe"
-{{- end }}
+disabled = true
 
 [custom.wsl]
 command = "echo 'WSL '"
