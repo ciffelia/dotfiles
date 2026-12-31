@@ -1,11 +1,13 @@
 .editorconfig
 README.md
 
-{{ if eq .chezmoi.os "windows" -}}
+{{ if or (eq .chezmoi.os "windows") (eq .chezmoi.os "darwin") -}}
 # zsh
 .zshenv
 .config/zsh
+{{ end }}
 
+{{ if eq .chezmoi.os "windows" -}}
 # lsd
 .config/lsd
 
